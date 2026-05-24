@@ -1,0 +1,61 @@
+# ==========================================
+# 1. Dependências do Ecossistema (Monorepo)
+# ==========================================
+node_modules/
+dist/
+build/
+.turbo/
+
+# ==========================================
+# 2. Segurança e Segredos (CRÍTICO)
+# ==========================================
+# Ignora arquivos de variáveis de ambiente locais de todos os microsserviços e front-end
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# ==========================================
+# 3. Front-end (Next.js / React)
+# ==========================================
+.next/
+out/
+.docusaurus/
+.cache/
+.serverless/
+
+# ==========================================
+# 4. Logs de Erros e Execução
+# ==========================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+*.log
+
+# ==========================================
+# 5. Configurações de IDEs e Sistema Operacional
+# ==========================================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ==========================================
+# 6. Banco de Dados e Prisma ORM local
+# ==========================================
+# Permite versionar os arquivos de migração SQL, mas descarta estados temporários
+.database/
+prisma/*.db
+prisma/*.db-journal
